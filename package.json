@@ -1,0 +1,23 @@
+{
+  "name": "@mythli/shotmark",
+  "version": "0.1.0",
+  "description": "Annotate screenshots from JSON with a local CLI or a browser canvas.",
+  "type": "module",
+  "exports": "./shotmark.mjs",
+  "bin": {
+    "shotmark": "./shotmark.mjs"
+  },
+  "files": [
+    "shotmark.mjs"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mythli/shotmark.git"
+  }
+}
